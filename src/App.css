@@ -1,0 +1,94 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #102a43;
+  background: #f0f4f8;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+input, select, textarea, button {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #bcccdc;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: #486581;
+  color: #fff;
+  border: none;
+}
+
+.videoWrap {
+  width: fit-content;
+  position: relative;
+  max-width: 100%;
+}
+
+video, .overlay {
+  width: min(900px, 100%);
+  border-radius: 8px;
+  border: 1px solid #9fb3c8;
+}
+
+.overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  touch-action: none;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label.full {
+  grid-column: 1 / -1;
+}
+
+pre {
+  background: #f0f4f8;
+  border-radius: 8px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.csvBlock {
+  max-height: 260px;
+}
+
+.error {
+  color: #d64545;
+}
